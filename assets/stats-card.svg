@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-label="已合并 28 个 PR">
 <title>gouyu-hou · 已合并 PR 统计</title>
-<desc>已合并 28 个 PR，其中 28 个来自他人仓库，近 30 天新增 24 个。</desc>
+<desc>已合并 28 个 PR，其中 28 个来自他人仓库，近 30 天新增 21 个。</desc>
 <style>
   text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
   .head { fill: var(--purple); font-size: 12px; font-weight: 600; letter-spacing: 0.18em; }
@@ -24,7 +24,7 @@
 <line class="div" x1="32" y1="58" x2="848" y2="58"/>
 <text class="big" x="32" y="102" dominant-baseline="central">28</text>
 <text class="bigUnit" x="107.60000000000001" y="102" dominant-baseline="central">↑ PR 已合并</text>
-<text class="subline" x="32" y="158" dominant-baseline="central">28 个来自他人仓库 · 近 30 天 +24</text>
+<text class="subline" x="32" y="158" dominant-baseline="central">28 个来自他人仓库 · 近 30 天 +21</text>
 <circle class="dotOff" cx="50.0" cy="198" r="1.5"/>
 <circle class="dotOff" cx="76.9" cy="198" r="1.5"/>
 <circle class="dotOff" cx="103.8" cy="198" r="1.5"/>
