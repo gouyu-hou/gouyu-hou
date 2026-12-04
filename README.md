@@ -15,5 +15,5 @@
 <p align="center"><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3Agouyu-hou%20is%3Amerged"><img src="assets/repo-5.svg" alt="agentscope-ai/agentscope" /></a></p>
 <p align="center"><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3Agouyu-hou%20is%3Amerged"><img src="assets/repo-6.svg" alt="simplexai-labs/linger" /></a></p>
 
-<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-04 19:25（UTC+8）</sub>
+<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-05 06:17（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
