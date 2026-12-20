@@ -16,5 +16,5 @@
 <p align="center"><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3Agouyu-hou%20is%3Amerged"><img src="assets/repo-6.svg" alt="bytedance/deer-flow" /></a></p>
 <p align="center"><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3Agouyu-hou%20is%3Amerged"><img src="assets/repo-7.svg" alt="agentscope-ai/agentscope" /></a></p>
 
-<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-20 02:59（UTC+8）</sub>
+<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-20 09:39（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
